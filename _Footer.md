@@ -1,0 +1,1 @@
+別に記載のない限り、このページの全てのコンテンツは[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.ja)に基づいて公開されています。
