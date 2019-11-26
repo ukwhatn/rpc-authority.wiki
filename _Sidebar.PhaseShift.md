@@ -9,9 +9,4 @@
 
 # PhaseShift
 
-## リファレンス
-
-### [Mixinライブラリ]
-
-* [SetSpacing()](/ukwhatn/rpc-authority/wiki/SetSpacing())
-* [SetTypography()](/ukwhatn/rpc-authority/wiki/SetTypography())
+編集中
